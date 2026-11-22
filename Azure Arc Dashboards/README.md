@@ -23,9 +23,9 @@ For IT administrators who manage hybrid and multi-cloud resources connected thro
 
 # 📖 Overview
 
-**Azure Arc Dashboards** is a collection of eight Azure portal dashboard templates in JSON format. Import them into the Azure portal to gain visibility into Arc-enabled servers (Windows and Linux), SQL workloads, Extended Security Updates, rollout progress, and Defender integration — without building dashboards from scratch.
+**Azure Arc Dashboards** is a collection of eight Azure portal dashboard templates in JSON format. Import them into the Azure portal to gain visibility into Arc-enabled servers (Windows and Linux), SQL workloads, Extended Security Updates, rollout progress, and Defender integration without building dashboards from scratch.
 
-All dashboards query **Azure Resource Graph (ARG/KQL)** at render time against Arc-enabled resource types — `microsoft.hybridcompute/machines`, `microsoft.hybridcompute/machines/extensions`, and `microsoft.azurearcdata/sqlserverinstances` / `SqlServerLicenses`. No agents, no log ingestion, no data collection rules: every tile reflects the live state of resources already onboarded to Arc.
+All dashboards query **Azure Resource Graph (ARG/KQL)** at render time against Arc-enabled resource types: `microsoft.hybridcompute/machines`, `microsoft.hybridcompute/machines/extensions`, and `microsoft.azurearcdata/sqlserverinstances` / `SqlServerLicenses`. They need no agents, log ingestion, or data collection rules, so every tile reflects the live state of resources already onboarded to Arc.
 
 ### 🎯 Coverage at a Glance
 
@@ -41,7 +41,7 @@ All dashboards query **Azure Resource Graph (ARG/KQL)** at render time against A
 # ✨ Core Features
 
 ### 🔹 Instant Hybrid Visibility
-* Pre-built layouts for estate profile, server inventory, and rollout tracking — zero dashboard work required.
+* Pre-built layouts cover the estate profile, server inventory, and rollout tracking, so there is no dashboard work to do.
 
 ### 🔹 KPI-First Layouts
 * Single-value tiles surface the headline numbers (server counts, cores, provisioned/connected states, ESU exposure) so leadership and ops teams read the same page.
@@ -53,7 +53,7 @@ All dashboards query **Azure Resource Graph (ARG/KQL)** at render time against A
 * Separate Windows, Linux, and SQL Server dashboards plus a combined unified inventory.
 
 ### 🔹 Tag-Driven Distribution Views
-* Charts break the estate down by `Application`, `Data Center`, `Business Unit`, and `Location` tags — edit one query line to match your own tagging scheme.
+* Charts break the estate down by `Application`, `Data Center`, `Business Unit`, and `Location` tags. Edit one query line to match your own tagging scheme.
 
 ### 🔹 Portal-Native Import
 * JSON files import directly via Azure Portal Dashboard Upload and can be shared with the team.
@@ -109,9 +109,9 @@ Arc - Defender Overview.json
 Security posture overview of Arc-enabled resources integrated with Microsoft Defender for Cloud and Defender for Endpoint.
 
 ### Key Views
-* **Coverage tiles** — Defender coverage per subscription and across the entire Azure estate, including percentage-wise coverage.
-* **Health & status** — Defender-enabled resource health status, coverage details, and combined Arc + Defender status per machine.
-* **MDE extension coverage** — Defender for Endpoint extension coverage, machines with the MDE extension deployed, plus totals for Arc servers that are MDE-enabled, connected, offline, and expired.
+* Coverage tiles: Defender coverage per subscription and across the entire Azure estate, including percentage-wise coverage.
+* Health & status: Defender-enabled resource health status, coverage details, and combined Arc + Defender status per machine.
+* MDE extension coverage: Defender for Endpoint extension coverage, machines with the MDE extension deployed, plus totals for Arc servers that are MDE-enabled, connected, offline, and expired.
 
 ---
 
@@ -126,11 +126,11 @@ Arc - Estate Profile.json
 High-level profile of the Arc estate: resource counts, OS distribution, SQL discovery, end-of-life exposure, and tag-based breakdowns.
 
 ### Key Views
-* **KPI row** — all servers, Windows servers, Windows Server Datacenter/Standard, SQL Server VMs, SQL Server instances, SQL Standard/Enterprise.
-* **EOL counters** — Windows Server 2012 (EOL 10 Oct 2023), SQL Server 2012 Std/Ent (EOL 12 Jul 2022), SQL Server 2014 (EOL 9 Jul 2024).
-* **OS analysis** — Windows and Linux servers by OS version, cores by OS version, OS type distribution, distinct OS SKUs/versions.
-* **Inventory grids** — servers per subscription/resource group, OS version by OS SKU.
-* **Tag distribution** — server and SQL distribution by `Application`, `Data Center`, `Business Unit`, and `Location` tags.
+* KPI row: all servers, Windows servers, Windows Server Datacenter/Standard, SQL Server VMs, SQL Server instances, SQL Standard/Enterprise.
+* EOL counters: Windows Server 2012 (EOL 10 Oct 2023), SQL Server 2012 Std/Ent (EOL 12 Jul 2022), SQL Server 2014 (EOL 9 Jul 2024).
+* OS analysis: Windows and Linux servers by OS version, cores by OS version, OS type distribution, distinct OS SKUs/versions.
+* Inventory grids: servers per subscription/resource group, OS version by OS SKU.
+* Tag distribution: server and SQL distribution by `Application`, `Data Center`, `Business Unit`, and `Location` tags.
 
 ---
 
@@ -145,10 +145,10 @@ Arc - ESU Tracker.json
 Tracks Extended Security Updates eligibility and assignment for Windows Server 2012 and SQL Server 2012/2014 Arc-connected workloads.
 
 ### Key Views
-* **ESU coverage charts** — Windows 2012 servers by ESU license state, SQL Server 2012 by state, and the full SQL 2014 estate.
-* **Unassigned analysis** — Windows 2012 and SQL 2012 servers with **no** ESU assigned, broken down by `Application` tag.
-* **Assignment visibility** — Windows 2012 / SQL 2012 ESU assignment by subscription and resource group; percentage of Windows ESUs assigned per subscription.
-* **Edition mix** — Windows Server 2012 Standard vs Datacenter, SQL 2012 and SQL 2014 edition distribution, SQL by application.
+* ESU coverage charts: Windows 2012 servers by ESU license state, SQL Server 2012 by state, and the full SQL 2014 estate.
+* Unassigned analysis: Windows 2012 and SQL 2012 servers with **no** ESU assigned, broken down by `Application` tag.
+* Assignment visibility: Windows 2012 / SQL 2012 ESU assignment by subscription and resource group; percentage of Windows ESUs assigned per subscription.
+* Edition mix: Windows Server 2012 Standard vs Datacenter, SQL 2012 and SQL 2014 edition distribution, SQL by application.
 
 > Data source: ESU state is read from `licenseProfile.esuProfile.licenseAssignmentState` and the SQL extension's `enableExtendedSecurityUpdates` setting. Eligible machines must carry Arc SQL license (PAYG) definitions for the assigned-versus-eligible math to populate.
 
@@ -168,7 +168,7 @@ Focused dashboard for Arc-enabled Linux servers: agent health, versions, extensi
 * Linux Azure Arc agent overview and current status.
 * Arc agent version counts and the operating systems running the agent.
 * Linux machines connected by Arc.
-* Extension status — whether extensions are allowed for Arc agents and which are enabled/installed, including extensions deployed per server.
+* Extension status: whether extensions are allowed for Arc agents and which are enabled/installed, including extensions deployed per server.
 
 ---
 
@@ -183,11 +183,11 @@ Arc - Rollout Progress Tracker.json
 Phase-based rollout progress: tracks adoption of Azure Arc across servers and SQL workloads from onboarding through connectivity and SQL enablement.
 
 ### Key Views
-* **Phase 1 — Server onboarding** — all servers, physical core count, provisioned (state = Succeeded) and connected (status = Success) servers; same four KPIs filtered to Windows servers.
-* **Phase 2 — SQL discovery** — servers with SQL Server discovered, SQL agent installed, at least one SQL instance, total SQL instances, servers with Standard/Enterprise editions, and SQL VMs on paid license types.
-* **Phase 3 — SQL enablement** — total databases, provisioned instances, and instances fully connected to Arc.
-* **Analytics** — servers onboarded by subscription and location, servers by OS, SQL Server by version, SQL license type (Enterprise/Standard).
-* **Detail grids** — server and SQL summaries by subscription/resource group/OS version, plus full per-server and per-SQL detail lists.
+* Phase 1, Server onboarding: all servers, physical core count, provisioned (state = Succeeded) and connected (status = Success) servers; same four KPIs filtered to Windows servers.
+* Phase 2, SQL discovery: servers with SQL Server discovered, SQL agent installed, at least one SQL instance, total SQL instances, servers with Standard/Enterprise editions, and SQL VMs on paid license types.
+* Phase 3, SQL enablement: total databases, provisioned instances, and instances fully connected to Arc.
+* Analytics: servers onboarded by subscription and location, servers by OS, SQL Server by version, SQL license type (Enterprise/Standard).
+* Detail grids: server and SQL summaries by subscription/resource group/OS version, plus full per-server and per-SQL detail lists.
 
 ---
 
@@ -224,7 +224,7 @@ Combined inventory of all Arc-enabled servers (Windows and Linux) in a single vi
 * All servers with breakdowns by OS, cores by OS, and OS type.
 * OS type breakdown by `Application` and `Location`, SQL servers per application, and physical core count per application.
 * Servers per subscription/resource group and OS version by OS SKU.
-* Tag distribution — servers by `Application`, `Location`, `Data Center`, and `Business Unit`.
+* Tag distribution: servers by `Application`, `Location`, `Data Center`, and `Business Unit`.
 * Arc Server Management benefits activation status.
 
 ---
@@ -241,8 +241,8 @@ Dashboard for Arc-enabled Windows servers with agent health, ESU license utiliza
 
 ### Key Views
 * Windows Azure Arc agent overview, agent version count, OS count, and machines connected by Arc.
-* **ESU & licensing** — Windows ESU license utilization, ESU assignment status per server, benefits activated, benefits and license type.
-* Extension status — whether extensions are allowed for Arc agents and which are enabled/installed, including extensions deployed per server.
+* ESU & licensing: Windows ESU license utilization, ESU assignment status per server, benefits activated, benefits and license type.
+* Extension status: whether extensions are allowed for Arc agents and which are enabled/installed, including extensions deployed per server.
 
 ---
 
@@ -251,7 +251,7 @@ Dashboard for Arc-enabled Windows servers with agent health, ESU license utiliza
 1. Go to the [Azure Portal](https://portal.azure.com/).
 2. Navigate to **Dashboard** then **Upload**.
 3. Select the desired `.json` file from this folder.
-4. The dashboard appears under **Private dashboards** — click **Share** to publish for the team.
+4. The dashboard appears under **Private dashboards**. Click **Share** to publish it for the team.
 5. If tiles appear empty, verify the dashboard's subscription/resource-group scope includes your Arc-enabled resources (see [Troubleshooting](#-troubleshooting)).
 
 ---
@@ -269,16 +269,16 @@ Dashboard for Arc-enabled Windows servers with agent health, ESU license utiliza
 ### Tag-Based Distribution Views
 Several tiles distribute the estate by `Application`, `Data Center`, `Business Unit`, and `Location` tags. The queries read `tags.Application`, `tags.DataCenter`, `tags.BusinessUnit`, and `tags.Location`.
 
-* **Option A (recommended):** apply the matching tag keys to your Arc machines — the tiles populate automatically.
-* **Option B:** edit a tile's query and change the `extend` line (e.g. `extend businessUnit = tostring(tags.BusinessUnit)`) to use your existing tag names.
+* Option A (recommended): apply the matching tag keys to your Arc machines so the tiles populate automatically.
+* Option B: edit a tile's query and change the `extend` line (e.g. `extend businessUnit = tostring(tags.BusinessUnit)`) to use your existing tag names.
 
 ### Scope and Filters
-* Use the portal dashboard toolbar to set the time range, or filter by **subscription**, **resource group**, or **tags** — every tile on the dashboard responds to these global filters.
+* Use the portal dashboard toolbar to set the time range, or filter by **subscription**, **resource group**, or **tags**. Every tile on the dashboard responds to these global filters.
 * For a fully scoped view, edit a specific tile and change its Query scope / resource picker.
 
 ### Editing a Tile
-1. Hover the tile and click the pencil - **Edit**.
-2. Adjust the KQL query (the `//` comments inside the queries mark the lines to edit — OS version, tag name, edition filter).
+1. Hover the tile and click the pencil (**Edit**).
+2. Adjust the KQL query (the `//` comments inside the queries mark the lines to edit: OS version, tag name, edition filter).
 3. Change the chart type, or pin the tile to another dashboard.
 4. Click **Done** (or **Save** to copy) to persist.
 
@@ -290,7 +290,7 @@ Several tiles distribute the estate by `Application`, `Data Center`, `Business U
 * Any OS with a browser for the Azure portal
 
 ### PowerShell
-* Not required — these are JSON dashboard templates
+* Not required; these are JSON dashboard templates
 
 ### Permissions
 * Access to the **Azure portal** with permission to create and share dashboards (Reader or above on the subscriptions you want to visualize)
@@ -321,10 +321,10 @@ Several tiles distribute the estate by `Application`, `Data Center`, `Business U
 
 # 🛡 Operational Notes
 * Ensure Arc-enabled resources are properly onboarded before importing.
-* Some dashboards require additional Azure services such as Defender for Cloud or SQL assessment solutions — enable them when those views matter.
+* Some dashboards require additional Azure services such as Defender for Cloud or SQL assessment solutions. Enable them when those views matter.
 * Filters for subscription, resource group, and tags can be customized per dashboard after import.
 * Tag-based distribution tiles only populate for resources carrying the `Application`, `Data Center`, `Business Unit`, or `Location` tags.
-* Dashboards are read-only views — importing never modifies Arc resources.
+* Dashboards are read-only views; importing never modifies Arc resources.
 * Keep the templates under version control: the import path is the same path teams use when they need a consistent view across tenants.
 
 ---
