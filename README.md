@@ -1,6 +1,6 @@
 <div align="center">
 
-# ☁️ Azure
+# ☁️ Azure-Arc-Dashboards
 
 **Azure portal dashboard templates for Arc-enabled hybrid estates**
 
@@ -40,7 +40,7 @@ The dashboard catalog, customization notes, and requirements are in the project'
 # 📂 Project Structure
 
 ```text
-Azure/
+Azure-Arc-Dashboards/
 │
 ├── Azure Arc Dashboards/
 │   ├── README.md               # Full project documentation
@@ -101,6 +101,6 @@ This skill and every script it generates are provided as-is with no warranty of 
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/mabdulkadrx)
 
-Built with [**PowerShell Enterprise Admin**](https://github.com/mabdulkadr/powershell-enterprise-admin-skill)
+Built with [**PowerShell Enterprise Admin**](https://github.com/mabdulkadr/powershell-enterprise-admin)
 
 </div>
