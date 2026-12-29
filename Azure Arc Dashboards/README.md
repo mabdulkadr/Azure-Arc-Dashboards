@@ -6,10 +6,10 @@
 
 For IT administrators who manage hybrid and multi-cloud resources connected through Azure Arc.
 
-[![Tools](https://img.shields.io/badge/Tools-8%20Dashboards-10B981?style=for-the-badge)](#-index)
-[![Platform](https://img.shields.io/badge/Platform-Azure%20Portal-0078D4?style=for-the-badge)](#️-requirements)
-[![Format](https://img.shields.io/badge/Format-JSON-FF6B35?style=for-the-badge)](#-index)
-[![License](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](#-license)
+[![Tools](https://img.shields.io/badge/Tools-8%20Dashboards-10B981?style=flat-square)](#-index)
+[![Platform](https://img.shields.io/badge/Platform-Azure%20Portal-0078D4?style=flat-square)](#️-requirements)
+[![Format](https://img.shields.io/badge/Format-JSON-FF6B35?style=flat-square)](#-index)
+[![License](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](#-license)
 
 </div>
 
@@ -336,15 +336,15 @@ See the repository [CHANGELOG.md](../CHANGELOG.md) for the full release history.
 
 See the repository [CONTRIBUTING.md](../CONTRIBUTING.md) for how to propose changes.
 
-## 📄 License
-
-This project is licensed under the [MIT License](../LICENSE).
-
 ## 👤 Author
 
 **Mohammad Abdelkader Omar**
 GitHub: [@mabdulkadr](https://github.com/mabdulkadr)
 Website: [momar.tech](https://momar.tech)
+
+## 📄 License
+
+This project is licensed under the [MIT License](../LICENSE).
 
 ## ⚠️ Disclaimer
 
