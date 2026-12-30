@@ -9,6 +9,7 @@ Eight Azure portal dashboard templates for Arc-connected servers, SQL servers, a
 [![Platform](https://img.shields.io/badge/Platform-Azure%20Portal-0078D4?style=flat-square)](#️-requirements)
 [![Format](https://img.shields.io/badge/Format-JSON-FF6B35?style=flat-square)](#-index)
 [![Data](https://img.shields.io/badge/Data-Azure%20Resource%20Graph-0078D4?style=flat-square)](#-overview)
+[![CI](https://github.com/mabdulkadr/Azure-Arc-Dashboards/actions/workflows/ci.yml/badge.svg)](https://github.com/mabdulkadr/Azure-Arc-Dashboards/actions)
 [![License](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](#-license)
 
 </div>
@@ -98,6 +99,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how to propose changes.
 **Mohammad Abdelkader Omar**
 GitHub: [@mabdulkadr](https://github.com/mabdulkadr)
 Website: [momar.tech](https://momar.tech)
+
+Tool page: [Azure Arc Dashboards on momar.tech](https://www.momar.tech/p/azure-arc-dashboards-tool.html)
 
 ## 📄 License
 
